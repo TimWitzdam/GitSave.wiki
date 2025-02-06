@@ -1,3 +1,4 @@
-Welcome to the GitSave wiki!
+Welcome to the GitSave documentation archive!\
+This will be preserved, but **not** updated.
 
-This page will be created in the future.
+You can find the new documentation here: https://witzdam.com/docs/gitsave 
